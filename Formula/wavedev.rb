@@ -3,8 +3,8 @@ class Wavedev < Formula
 
   desc "File-based, daemonless orchestrator for parallel agent chats"
   homepage "https://github.com/GiGGioSo/wavedev"
-  url "https://files.pythonhosted.org/packages/9c/43/aa3a17d5b09b5333d68189f27770121a84a73de3ae815c7cf4f7dbcc2a0e/wavedev-1.2.0.tar.gz"
-  sha256 "620368ec681e639e30d9b519919767946c7f837af02d40b35e0cea637bef4dd1"
+  url "https://files.pythonhosted.org/packages/89/eb/dc8b1b222bda76e8b1355ee7735ebbe71b354d63033e730edb003e3bcffb/wavedev-1.3.0.tar.gz"
+  sha256 "ad9a0754ed57481dc620d4dad1bbbd9e11f0e6e91c9e4f2582b43be9a9a3b572"
   license "Apache-2.0"
 
   depends_on "python@3.13"
