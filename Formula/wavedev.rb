@@ -1,11 +1,12 @@
 class Wavedev < Formula
   include Language::Python::Virtualenv
 
-  desc "File-based, daemonless orchestrator for parallel agent chats"
-  homepage "https://github.com/GiGGioSo/wavedev"
-  url "https://files.pythonhosted.org/packages/89/eb/dc8b1b222bda76e8b1355ee7735ebbe71b354d63033e730edb003e3bcffb/wavedev-1.3.0.tar.gz"
-  sha256 "ad9a0754ed57481dc620d4dad1bbbd9e11f0e6e91c9e4f2582b43be9a9a3b572"
+  desc "File-based CLI for parallel AI coding agent chats around one shared plan"
+  homepage "https://wavedev.art"
+  url "https://files.pythonhosted.org/packages/7f/fc/e8436dbae412c3817cb1902ac26c200e15e8a2bd3cc7dd382e1991389d5a/wavedev-0.4.0.tar.gz"
+  sha256 "3c34ef657e202f7370e7e33507704bafe7ce299fa722c350000e2091f734708b"
   license "Apache-2.0"
+  version_scheme 1
 
   depends_on "python@3.13"
 
