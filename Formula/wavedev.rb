@@ -3,8 +3,8 @@ class Wavedev < Formula
 
   desc "File-based CLI for parallel AI coding agent chats around one shared plan"
   homepage "https://wavedev.art"
-  url "https://files.pythonhosted.org/packages/7f/fc/e8436dbae412c3817cb1902ac26c200e15e8a2bd3cc7dd382e1991389d5a/wavedev-0.4.0.tar.gz"
-  sha256 "3c34ef657e202f7370e7e33507704bafe7ce299fa722c350000e2091f734708b"
+  url "https://files.pythonhosted.org/packages/81/6d/cf598ebb7b5f417d5de468bcea3fa99abcc059d7b372e2d99702052a5ee8/wavedev-0.4.1.tar.gz"
+  sha256 "2fc5e61cf5729c9488f017cdd1930814d5c3b1aa5a8bee3889f62bce7a9e9400"
   license "Apache-2.0"
   version_scheme 1
 
